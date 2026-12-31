@@ -1,0 +1,17 @@
+Voice Desk 1.1 beta  |  Zero Budget AI
+Windows 10/11 x64. Independent desktop interface. Not affiliated with Hexgrad.
+The interface and engine scripts by Zero Budget AI are provided with source for this beta.
+Setup downloads eSpeak NG loader, phonemizer and lameenc from PyPI and verifies SHA-256 before extracting them.
+Kokoro 82M v1.0, model and voice files, Apache 2.0. See LICENSE-Kokoro.txt.
+https://huggingface.co/hexgrad/Kokoro-82M
+https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+Runtime: Python 3.13.7 (runtime/LICENSE.txt), packages and notices in runtime/Lib/site-packages.
+https://www.python.org/downloads/release/python-3137/
+Kokoro ONNX 0.7.0: https://github.com/thewh1teagle/kokoro-onnx
+ONNX Runtime: https://github.com/microsoft/onnxruntime
+Phonemizer 3.6.0 (GPLv3): https://github.com/bootphon/phonemizer
+eSpeak NG (GPLv3 or later): https://github.com/espeak-ng/espeak-ng
+Loader: https://pypi.org/project/espeakng-loader/0.2.4/
+Lameenc 1.9.0 (LGPLv3 or later): https://github.com/chrisstaite/lameenc
+LAME: https://lame.sourceforge.io/
+No network requests are required to generate speech. Scripts, settings and audio are stored locally in the history until removed.
